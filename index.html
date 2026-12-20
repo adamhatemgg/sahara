@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahra | SysPet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">🐪</div>
+        <div><h1>Sahra <span>✦</span></h1><p>Your computer companion</p></div>
+      </div>
+      <div class="project-badge"><span class="online-dot"></span><b>SysPet</b><small>Project 12 · AAST</small></div>
+    </header>
+
+    <main>
+      <section class="hero-grid">
+        <div class="camel-stage">
+          <div class="sun"></div><div class="dune dune-back"></div><div class="dune dune-front"></div>
+          <div class="palm palm-one">♣</div>
+          <div class="camel-wrap" id="camelWrap">
+            <svg class="camel-art" viewBox="0 0 440 430" role="img" aria-label="Sahra the camel mascot">
+              <ellipse class="camel-shadow" cx="220" cy="394" rx="170" ry="19"/>
+              <!-- legs and body -->
+              <path class="leg" d="M105 275 Q91 329 101 370 Q105 390 139 390 Q160 387 151 369 L145 329 L164 286Z"/>
+              <path class="leg" d="M246 286 Q251 334 266 371 Q278 393 308 386 Q323 380 307 360 L285 309 L294 279Z"/>
+              <path class="body" d="M72 250 Q82 198 143 195 Q184 151 240 188 Q297 179 334 232 Q359 275 331 328 Q305 363 246 357 L123 354 Q69 341 58 301 Q52 273 72 250Z"/>
+              <!-- neck -->
+              <path class="neck" d="M265 268 Q260 225 245 195 Q224 157 242 112 Q254 77 282 71 Q310 70 316 96 Q320 117 302 137 Q285 157 302 190 L334 265 Q316 294 285 294Z"/>
+              <!-- head -->
+              <path class="head" d="M242 102 Q226 72 244 47 Q262 20 302 28 Q337 31 351 58 Q365 82 346 105 Q333 122 304 121 L276 139 Q251 130 242 102Z"/>
+              <path class="muzzle" d="M316 91 Q347 83 366 102 Q381 120 362 137 Q342 151 315 132 L300 116Z"/>
+              <path class="ear" d="M266 51 Q243 15 226 29 Q218 48 248 75Z"/>
+              <path class="ear inner" d="M250 48 Q240 34 235 38 L251 61Z"/>
+              <path class="hair" d="M252 49 Q241 26 264 17 Q272 -1 292 15 Q312 0 320 24 Q341 21 341 45 Q322 37 311 49 Q293 35 278 51Z"/>
+              <!-- saddle blanket -->
+              <path class="blanket" d="M82 225 Q130 185 194 205 Q238 211 262 253 L245 302 Q179 275 103 304 Q77 277 82 225Z"/>
+              <path class="blanket-trim" d="M84 232 Q153 192 202 215 Q239 229 257 258"/>
+              <path class="blanket-pattern" d="M111 224 l12 13 12-13 12 13 12-13 12 13 12-13 12 13 12-13"/>
+              <path class="tassels" d="M101 286 l-4 22 m27-23 -2 25 m28-27 1 26 m29-25 4 23 m29-17 8 20"/>
+              <!-- tail -->
+              <path class="tail" d="M75 276 Q42 275 39 308 Q37 328 56 331"/>
+              <path class="tail-tip" d="M55 324 q-19 6-14 23 q18 2 23-13Z"/>
+              <!-- face details; changed by mood classes -->
+              <g class="face-happy">
+                <path class="eye" d="M278 78 Q289 64 302 78"/>
+                <path class="smile" d="M333 113 Q347 130 360 112"/>
+              </g>
+              <g class="face-tired">
+                <path class="eye" d="M277 80 Q290 76 302 81"/>
+                <path class="smile" d="M334 119 Q347 115 358 119"/>
+              </g>
+              <g class="face-hungry">
+                <ellipse class="eye-dot" cx="291" cy="78" rx="5" ry="8"/>
+                <ellipse class="mouth-open" cx="349" cy="120" rx="9" ry="12"/>
+              </g>
+              <g class="face-feverish">
+                <path class="eye" d="M278 80 l10 -5 9 5"/>
+                <path class="eye" d="M315 80 l10 -5 9 5"/>
+                <path class="mouth-open" d="M337 116 q12-10 22 2 q-8 18-20 8Z"/>
+                <path class="sweat" d="M365 76 q-12 15 0 19 q12-4 0-19Z"/>
+              </g>
+              <g class="face-scared">
+                <ellipse class="eye-dot" cx="290" cy="78" rx="7" ry="10"/>
+                <ellipse class="eye-dot" cx="322" cy="78" rx="7" ry="10"/>
+                <ellipse class="mouth-open" cx="348" cy="119" rx="8" ry="12"/>
+              </g>
+              <g class="face-worried">
+                <path class="brow" d="M278 68 l20 8 M316 76 l18-8"/>
+                <ellipse class="eye-dot" cx="291" cy="82" rx="5" ry="7"/>
+                <ellipse class="eye-dot" cx="324" cy="82" rx="5" ry="7"/>
+                <path class="smile" d="M337 126 Q348 116 359 126"/>
+              </g>
+              <g class="face-sleeping">
+                <path class="eye" d="M279 82 q12 8 24 0 M313 82 q12 8 24 0"/>
+                <path class="smile" d="M337 119 q10 8 20 0"/>
+                <text class="zzz" x="365" y="56">Z</text>
+              </g>
+              <circle class="cheek" cx="319" cy="105" r="8"/>
+              <circle class="medallion" cx="278" cy="275" r="24"/>
+              <text class="medallion-text" x="278" y="282" text-anchor="middle">✦</text>
+            </svg>
+            <div class="speech-bubble" id="message">I'm feeling great today!</div>
+          </div>
+          <div class="camel-caption">Sahra is keeping an eye on your machine.</div>
+        </div>
+
+        <div class="right-column">
+          <div class="mood-panel">
+            <div class="mood-title"><span class="mood-icon" id="moodIcon">☻</span><span id="mood">Happy</span></div>
+            <div class="ascii-face" id="face">(^_^)</div>
+            <div class="mood-subtitle">CURRENT MOOD</div>
+          </div>
+          <section class="stats">
+            <article class="stat-card cpu"><div class="stat-heading"><span>▣</span> CPU</div><strong id="cpu">15<small>%</small></strong><div class="meter"><i id="cpuBar" style="width:15%"></i></div></article>
+            <article class="stat-card memory"><div class="stat-heading"><span>▥</span> Memory</div><strong id="memory">42<small>%</small></strong><div class="meter"><i id="memoryBar" style="width:42%"></i></div></article>
+            <article class="stat-card disk"><div class="stat-heading"><span>▤</span> Disk</div><strong id="disk">63<small>%</small></strong><div class="meter"><i id="diskBar" style="width:63%"></i></div></article>
+          </section>
+          <section class="alerts-panel">
+            <h2><span>!</span> System Alerts</h2>
+            <div class="alert-good" id="alertText"><b>✓</b> No alerts. Everything is fine!</div>
+          </section>
+        </div>
+      </section>
+
+      <section class="history-panel">
+        <div class="history-top"><h2>▥ Sahra's History</h2><div class="range-buttons"><button class="active" data-range="1h">1h</button><button data-range="6h">6h</button><button data-range="12h">12h</button><button data-range="24h">24h</button></div></div>
+        <div class="legend"><span><i class="green"></i> CPU</span><span><i class="blue"></i> Memory</span><span><i class="orange"></i> Disk</span></div>
+        <div class="chart-wrap"><canvas id="historyChart" aria-label="System history chart"></canvas></div>
+      </section>
+      <footer>✦ Keep your PC healthy — Sahra is on duty ✦ <span>SysPet · Operating Systems Project</span></footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
