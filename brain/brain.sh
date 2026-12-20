@@ -27,4 +27,5 @@ else
 fi
 echo "Mood: $mood"
 echo "{\"cpu\": $cpu, \"memory\": $mem, \"disk\": $disk, \"load\": $load, \"mood\": \"$mood\"}" > status.json
+echo "$cpu,$mem,$disk,$load" >> brain/history.csv
 done
