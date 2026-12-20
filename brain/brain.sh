@@ -13,13 +13,13 @@ mem_int=${mem%.*}
 if [ $cpu_int -gt 80 ] 
 then
   mood="tired"
-elif[ $disk -gt 80 ]
+elif [ $disk -gt 80 ]
 then 
   mood="hungry"
 elif [ $mem_int -gt 80 ]  
 then
   mood="worried"
-elif [$cpu_int -lt 2]
+elif [ $cpu_int -lt 2 ]
 then 
    mood="sleeping"
 else
