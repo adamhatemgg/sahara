@@ -62,8 +62,19 @@ document.querySelectorAll(".range-buttons button").forEach(button=>{
   });
 });
 window.addEventListener("resize",drawChart);
-updateStats(15,42,63);
-updatePet("tired");
+async function loadStatus() {
+  try {
+    const res = await fetch("status.json?t=" + Date.now());
+    const data = await res.json();
+    updateStats(data.cpu, data.memory, data.disk);
+    updatePet(data.mood);
+  } catch (e) {
+    console.log("Waiting for status.json...");
+  }
+}
+
+loadStatus();
+setInterval(loadStatus, 5000);
 requestAnimationFrame(drawChart);
 
 // Demo mood controls for development. Remove this helper before final submission if desired.
