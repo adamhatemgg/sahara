@@ -1,0 +1,6 @@
+sshd
+nginx
+python3
+node
+systemd
+bash
